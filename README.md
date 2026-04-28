@@ -85,7 +85,11 @@ Manual accessibility validation was performed using keyboard navigation and NVDA
 
 ## 📷 Screenshots
 
-Relevant issues and examples are documented in the `/screenshots` folder.
+<img width="885" height="415" alt="NVDA" src="https://github.com/user-attachments/assets/14e77e99-6d26-416a-bece-e2c0a032e7b7" />
+<img width="885" height="371" alt="light house testing" src="https://github.com/user-attachments/assets/46ef74dd-6ba6-40bd-ac22-f1cb5fd25a69" />
+<img width="1770" height="829" alt="Captura de pantalla 2026-04-28 185747" src="https://github.com/user-attachments/assets/c8ca7a98-18cd-438d-959a-c1bac2c45c8b" />
+<img width="1894" height="937" alt="Captura de pantalla 2026-04-24 120822" src="https://github.com/user-attachments/assets/f9860653-b1ce-44d4-b750-bb20efd7385e" />
+
 
 ## 🎯 Conclusion
 
